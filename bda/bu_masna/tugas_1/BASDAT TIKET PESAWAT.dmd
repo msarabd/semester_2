@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="BASDAT TIKET PESAWAT" id="5BC5E472-97DE-1771-68A5-3340D6D7CD42" version="3.5">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:34:14 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>5BC5E472-97DE-1771-68A5-3340D6D7CD42</designId>
+</OSDM_Design>

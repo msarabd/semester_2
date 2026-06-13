@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Gunakan" directorySegmentName="seg_0" id="35FB6B1E-74AF-C628-D339-019A98F1E089">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:13:22 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<sourcePk>DC0D687C-1422-31FF-B735-F9F153FF3070</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Digunakan</nameOnSource>
+<nameOnTarget>Menggunakan</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0CDAB870-1192-6DFA-F1B5-39957B712B57</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>07CDFD70-4EF9-799F-AA9A-90465AA86785</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

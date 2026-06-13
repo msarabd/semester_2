@@ -1,0 +1,98 @@
+Dikerjakan oleh : Rendy (2509106069) dan Mahdi Sarwan Abdullah (2509106067)
+
+PROGRAM: Sistem Pelacakan Penerbangan
+
+DEKLARASI GLOBAL
+    SET jumlahMaskapai = 5
+    SET id[5] = {"GA123", "SQ998", "QA001", "AF442", "EK088"}
+    SET asal[5] = {"Indonesia", "Singapore", "Qatar", "France", "UAE"}
+    SET ketinggian[5] = {"10.000 m", "11.500 m", "12.000 m", "N/A", "10.500 m"}
+    SET statusTerbang[5] = {"On Schedule", "Landing", "Cruising", "Delayed", "On Schedule"}
+
+FUNGSI bersihkanTerminal()
+    // Menjalankan perintah sistem untuk menghapus teks di layar
+    CALL system("clear" OR "cls")
+END FUNGSI
+
+FUNGSI loading()
+    PRINT "[ SYSTEM ] Initializing Long-Range Radar..."
+    FOR i IN 0 TO 19 DO
+        PRINT "█"
+        DELAY 30ms
+    END FOR
+    
+    SET animasi[4] = {"/", "-", "\\", "|"}
+    FOR i IN 0 TO 9 DO
+        SET animIndex = i MOD 4
+        PRINT "\rScanning Airspace ", animasi[animIndex], " detecting signals..."
+        DELAY 100ms
+    END FOR
+    PRINT "✔ Radar Scan Complete!"
+END FUNGSI
+
+FUNGSI tampilkanTabelPenerbangan()
+    PRINT "HASIL SCAN RADAR (DATABASE PENERBANGAN):"
+    PRINT "=========================================================================="
+    PRINT "| Idx | ID           | Asal         | Ketinggian   | Status         |"
+    PRINT "=========================================================================="
+    FOR i IN 0 TO jumlahMaskapai - 1 DO
+        PRINT "| ", i, " | ", id[i], " | ", asal[i], " | ", ketinggian[i], " | ", statusTerbang[i], " |"
+        IF i < jumlahMaskapai - 1 THEN
+            PRINT "|-----|--------------|--------------|--------------|----------------|"
+        END IF
+    END FOR
+    PRINT "=========================================================================="
+END FUNGSI
+
+FUNGSI latihanIndeksArray()
+    PRINT "[ LATIHAN INDEKS ARRAY ]"
+    PRINT "Total data di memori: ", jumlahMaskapai, " elemen."
+    
+    FOR i IN 0 TO jumlahMaskapai - 1 DO
+        PRINT "  Indeks [", i, "] -> ", id[i]
+    END FOR
+
+    PRINT "Masukkan nomor indeks untuk melihat detail (0-4): "
+    INPUT pilihanIndeks
+
+    IF pilihanIndeks >= 0 AND pilihanIndeks < jumlahMaskapai THEN
+        PRINT "✔ AKSES BERHASIL"
+        PRINT "Detail data pada indeks ke-", pilihanIndeks, ":"
+        PRINT "  > ID Pesawat      : ", id[pilihanIndeks]
+        PRINT "  > Asal            : ", asal[pilihanIndeks]
+        PRINT "  > Ketinggian      : ", ketinggian[pilihanIndeks]
+        PRINT "  > Status Terbang  : ", statusTerbang[pilihanIndeks]
+    ELSE
+        PRINT "✖ KESALAHAN: Indeks ", pilihanIndeks, " tidak ditemukan!"
+    END IF
+    
+    PRINT "Tekan Enter untuk kembali..."
+    PAUSE
+END FUNGSI
+
+ALGORITMA UTAMA (Main)
+    DO
+        CALL bersihkanTerminal()
+        PRINT "=== PROFIL KELOMPOK | TUGAS ALPRO LANJUT ==="
+        PRINT "1. Pantau Radar Pesawat (Tampilkan Tabel)"
+        PRINT "2. Cari Detail Data (Latihan Indeks Array)"
+        PRINT "3. Matikan Sistem Pelacakan (Keluar)"
+        PRINT "Pilih Opsi > "
+        INPUT pilihan
+
+        IF pilihan == 1 THEN
+            CALL bersihkanTerminal()
+            CALL loading()
+            CALL tampilkanTabelPenerbangan()
+            PRINT "Tekan Enter untuk kembali..."
+            PAUSE
+        ELSE IF pilihan == 2 THEN
+            CALL bersihkanTerminal()
+            CALL latihanIndeksArray()
+        END IF
+
+    WHILE pilihan != 3
+    
+    CALL bersihkanTerminal()
+    PRINT "[ SISTEM DINONAKTIFKAN ]"
+END PROGRAM

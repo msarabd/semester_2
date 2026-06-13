@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7A3B2F70-0C5F-3AA7-0F97-F46309D0DF68" containerWithKeyObject="98BA4529-CD99-4761-B689-D5F7D68C308C" localFKIndex="16FEB632-59C6-AA4A-CD12-3AEBF3B71842" name="Penerbangan_Maskapai_FK">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>8576C014-5028-F1FC-17E9-50C39CAD81C4</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<referredTableLongName>Maskapai</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F535A506-F841-4D1E-ADA6-273356EC6E55</referredTableID>
+<keyObject>1FF6E16C-B1AA-B611-4913-790B393F573E</keyObject>
+<referredKeyID>1FF6E16C-B1AA-B611-4913-790B393F573E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_Maskapai</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

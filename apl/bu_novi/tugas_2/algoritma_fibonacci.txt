@@ -1,0 +1,19 @@
+1) Tentukan variabel angka Fibonacci: fk (angka sekarang), fk_1 (satu angka sebelum fk), dan fk_2 (dua angka sebelum fk).
+
+2) Cari angka Fibonacci terkecil (fk) yang nilainya lebih besar atau sama dengan jumlah data di dalam array.
+
+3) Buat variabel offset dengan nilai awal -1 untuk menandai batas area data yang sudah dibuang atau dilewati.
+
+4) Bandingkan angka target dengan data pada indeks i, di mana i adalah nilai terkecil antara (offset + fk_2) atau indeks terakhir array.
+
+5) Jika angka di indeks i cocok dengan target, maka pencarian selesai dan kembalikan nilai indeks i.
+
+6) Jika angka di indeks i lebih kecil dari target, geser batas offset ke posisi i dan turunkan deret Fibonacci sebanyak satu langkah (geser ke kiri di deret Fibonacci).
+
+7) Jika angka di indeks i lebih besar dari target, tetap gunakan offset yang lama tapi turunkan deret Fibonacci sebanyak dua langkah sekaligus.
+
+8) Ulangi proses perbandingan (Langkah 4 sampai 7) selama nilai fk masih lebih besar dari 1.
+
+9) Lakukan pengecekan terakhir pada elemen di posisi offset + 1 jika deret Fibonacci sudah mencapai angka 1.
+
+10) Jika semua langkah sudah dilewati dan data tetap tidak ditemukan, kembalikan nilai -1.

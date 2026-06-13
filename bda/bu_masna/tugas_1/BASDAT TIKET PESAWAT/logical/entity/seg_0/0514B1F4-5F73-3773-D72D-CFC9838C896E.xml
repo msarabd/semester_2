@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0514B1F4-5F73-3773-D72D-CFC9838C896E" name="Pelanggan">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:34:21 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Pelanggan" id="069452F1-FF31-C9C7-2891-8720F9E874AE">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:39:10 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama_Pelanggan" id="C4195BDF-412E-4247-6E07-D254C58A3027">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:40:02 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Email" id="D2F037A6-115B-3345-FAC6-66485671A00D">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:40:56 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="No_Telepon" id="42A9FC51-BB08-2A30-B144-E422B8B93DC5">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:41:38 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Password" id="992BC7EA-C125-1EDB-D76C-246807E195C6">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:42:13 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Tanggal_Daftar" id="B4A428AA-6CB8-CC18-BBEC-3E7A4A9D3373">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:42:34 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Alamat" id="8D978B72-4C30-475C-6F16-8DD5075F4A75">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 05:37:40 UTC</createdTime>
+<generatorID>DFA84CF3-B29E-EB28-44BB-18C651337A92</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="66EDE8D2-6AE8-A533-B8C1-46F1A14883B8" name="Pelanggan PK">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:39:59 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>069452F1-FF31-C9C7-2891-8720F9E874AE</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Memiliki" directorySegmentName="seg_0" id="D3ADFEE1-CA30-F8E5-45A2-3C616A979815">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 14:44:04 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<sourcePk>04001FD0-5F4C-262A-4433-2D0F5FB484F3</sourcePk>
+<targetPk>B92AC017-4344-97A0-4A56-60C24D1F0F7D</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Memiliki</nameOnSource>
+<nameOnTarget>Dimiliki</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C658493B-6884-D1D6-E78E-CB13CD19CE4D</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>C2C622E7-9E23-3F93-6DC8-300CDB78B259</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

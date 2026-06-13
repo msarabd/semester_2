@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8571100D-F0BD-23A9-2E77-ECFD55DCCCBB" containerWithKeyObject="5B423FD8-2FFA-BFE9-C59D-5950685C8465" localFKIndex="23D9C4F6-8BE0-0A10-6C24-948CA34879F3" name="Pemesanan_Detail_Pemesanan_FK">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 14:56:43 UTC</createdTime>
+<generatorID>D3ADFEE1-CA30-F8E5-45A2-3C616A979815</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<referredTableLongName>Detail_Pemesanan</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A591EF03-8F57-91E8-954D-29AE05F6DAE7</referredTableID>
+<keyObject>75652EB8-5F9D-EB09-9447-CE4B4456DCD4</keyObject>
+<referredKeyID>75652EB8-5F9D-EB09-9447-CE4B4456DCD4</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_Detail</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

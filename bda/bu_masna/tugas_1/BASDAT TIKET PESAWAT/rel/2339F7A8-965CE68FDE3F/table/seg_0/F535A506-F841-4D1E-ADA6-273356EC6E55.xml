@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F535A506-F841-4D1E-ADA6-273356EC6E55" name="Maskapai">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>26A6427A-7D5C-7AE1-0B15-B94454A260E8</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_Maskapai" id="62E7FAEA-48E1-347E-9F3E-C60D3D9C32D6">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>A36E919C-798B-4844-FEAD-5EB0B113EE62</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama_Maskapai" id="D01592BD-A721-E27F-C2BA-D658AE48001B">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>423354A1-1536-8784-33C2-58B9316748A6</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kode_Maskapai" id="8192B1A5-82D4-79CF-CE10-8BCCD8CE5A8F">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>2EBD74A6-E5BB-FF70-74F3-E1ACD4F351A9</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Negara" id="1599CA7B-A5F5-2ABA-114B-FA1576D0773D">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>07801CFC-B4DB-14C9-5EF6-3A24D7B3ADF6</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1FF6E16C-B1AA-B611-4913-790B393F573E" name="Maskapai_PK">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>4392586A-2479-8EBB-F35E-FCB94926CD74</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="62E7FAEA-48E1-347E-9F3E-C60D3D9C32D6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

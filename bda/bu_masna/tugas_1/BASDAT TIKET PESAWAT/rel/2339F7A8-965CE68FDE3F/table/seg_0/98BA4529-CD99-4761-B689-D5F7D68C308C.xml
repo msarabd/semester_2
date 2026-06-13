@@ -1,0 +1,200 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="98BA4529-CD99-4761-B689-D5F7D68C308C" name="Penerbangan">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>A1B941E1-6E5C-73FB-E0B3-DC9943893FF0</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_Penerbangan" id="FA29B358-3591-4015-6803-4EDFF1A5608B">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>7EA1ED2B-E5C2-3571-76DD-4DA27C7164BD</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kode_Penerbangan" id="10766C4D-38A5-0BC0-5E2B-5280F3D38E05">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>1F847F64-5DDA-9B35-BEF1-BA75456980E5</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Tanggal_Berangkat" id="92F9C4E9-9A15-DC9B-99BC-30E5613D8074">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>37B3D28A-83DB-2AB8-4BBD-7D0A66B329AE</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Waktu_Berangkat" id="A06E9A4D-84E1-B07F-5B6E-C8F713AB5947">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>E841E576-9521-94BE-A913-476F1F082850</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Waktu_Tiba" id="4A09E7F2-530D-A114-55A7-DC587724E10A">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>1ED9EC2E-ED38-BD54-06B3-7A71B8443E47</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT014</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Maskapai_ID_Maskapai" id="88E7327C-1C3C-2C61-8720-79886103C6C7">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>1D30F6C5-A0E0-4E8A-AE30-96C1090CDD02</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7A3B2F70-0C5F-3AA7-0F97-F46309D0DF68" referredColumn="62E7FAEA-48E1-347E-9F3E-C60D3D9C32D6"/>
+</associations>
+</Column>
+<Column name="Bandara_ID_Bandara" id="C2AD8B23-2663-325D-1A5D-62E378E36A02">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>B0FD1198-C62A-A8B0-A6B7-8E6DC63C7A92</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="58952996-7557-0C16-FD02-D1E3510D06F1" referredColumn="374E4378-DB30-22B9-E8E4-76A387FCB59A"/>
+</associations>
+</Column>
+<Column name="Status_Penerbangan" id="1D299309-A228-E35D-6760-E6D52AD4E6BB">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 14:56:43 UTC</createdTime>
+<generatorID>E961EFCB-3F7F-4FA3-67A2-A556A8EA488C</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Bandara_Asal" id="D6C0F279-92CA-93D4-EA1B-15E1E067CF5E">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 14:56:43 UTC</createdTime>
+<generatorID>7AD5CA0F-3F00-7377-5E77-7BCD83116D39</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Bandara_Tujuan" id="2E190824-3852-13F3-954D-1683818FDB0B">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 14:56:43 UTC</createdTime>
+<generatorID>76DD9BFC-319E-9A5B-16EA-89E56D760876</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Bandara_ID_Bandara2" id="4C7B2355-65E1-7E31-F616-28C89EFF3187">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 14:56:43 UTC</createdTime>
+<generatorID>D7439B93-BACA-4D30-236F-97C2FE20D4F8</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D3BAEF69-9E2A-1EFB-1192-96BFED34DE4B" referredColumn="374E4378-DB30-22B9-E8E4-76A387FCB59A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D7B02B64-9E8D-87C3-18F6-FD643C0926A8" name="Penerbangan_PK">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>56FD97CF-042F-C8A8-F0E4-8A1F3682C110</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FA29B358-3591-4015-6803-4EDFF1A5608B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="16FEB632-59C6-AA4A-CD12-3AEBF3B71842" name="Penerbangan_Maskapai_FK">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>8576C014-5028-F1FC-17E9-50C39CAD81C4</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="88E7327C-1C3C-2C61-8720-79886103C6C7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6FF41CBE-7C46-7675-C21B-22925B8BAC35" name="Penerbangan_Bandara_FK">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>DF90C554-9872-84FE-074E-40AD90648D44</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C2AD8B23-2663-325D-1A5D-62E378E36A02"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E26346DD-BE7A-0A18-EF37-6EB870AD7023" name="Penerbangan_Bandara_FKv2">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 14:56:43 UTC</createdTime>
+<generatorID>74D786A6-D5D0-7164-797F-D86451B7C5B1</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4C7B2355-65E1-7E31-F616-28C89EFF3187"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

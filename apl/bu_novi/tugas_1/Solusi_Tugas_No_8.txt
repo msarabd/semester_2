@@ -1,0 +1,36 @@
+Dikerjakan oleh : Mahdi Sarwan Abdullah (2509106067)
+
+#include <iostream>
+
+using namespace std;
+
+void tampilanMatriks(int matriks[5][5], int baris, int kolom) {
+    for (int i = 0; i < baris; i++) {
+        cout << "[ ";
+        for (int j = 0; j < kolom; j++) {
+            cout << matriks[i][j] << " ";
+        }
+        cout << "]" << endl;
+    }
+}
+
+
+
+int main() {
+
+    const int baris = 5;
+    const int kolom = 5;
+
+        int matriks[baris][kolom] = {
+            {9, 9, 9, 9, 0},
+            {9, 9, 9, 0, 1},
+            {9, 9, 0, 1, 1},
+            {9, 0, 1, 1, 1},
+            {0, 1, 1, 1, 1}
+        };
+
+    cout << "Tampilan Matriks :\n" << endl;
+    tampilanMatriks(matriks, baris, kolom);
+        
+    return 0;
+}

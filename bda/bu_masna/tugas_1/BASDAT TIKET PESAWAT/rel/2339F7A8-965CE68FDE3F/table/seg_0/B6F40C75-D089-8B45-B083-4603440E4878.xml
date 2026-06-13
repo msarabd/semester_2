@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B6F40C75-D089-8B45-B083-4603440E4878" name="Bandara">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:01 UTC</createdTime>
+<generatorID>79B4D09F-D3D1-5569-58D1-E69754A1FDAE</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_Bandara" id="374E4378-DB30-22B9-E8E4-76A387FCB59A">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>09ECEFBF-3878-8F22-D7F6-A5C4D4403CE5</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama_Bandara" id="E6712C48-29C4-9FE6-EA2F-276C2B66915F">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>CB872F8B-FF37-95DB-80E7-2D38E274792C</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kode_Bandara" id="6C930C34-E7D8-0DD8-B22B-AED807AC837C">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>EDB4120D-245F-9332-F8B5-0EA87DDE21D8</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kota" id="3120BA34-2622-E820-7AD4-4BCEA61E1B1A">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>7FFD2E55-5D0B-DD50-FE85-8229B9ECFF8F</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Negara" id="C03BA203-CD87-F49F-10AB-977964DCD632">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>FCB1AC04-4B9E-DD56-820D-25D75BFF699E</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Zona_Waktu" id="E38D459C-CC87-975D-18DB-E3897697748B">
+<createdBy>ASUS</createdBy>
+<createdTime>2026-04-20 14:56:43 UTC</createdTime>
+<generatorID>B09AFD0D-E3B6-61E5-7CDA-7C6DE998A2BB</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9B81330F-F0D2-DD69-7B41-520084ACF8D4" name="Bandara_PK">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:22:02 UTC</createdTime>
+<generatorID>BCF6C242-F795-B654-406A-978CC866BCF1</generatorID>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="374E4378-DB30-22B9-E8E4-76A387FCB59A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

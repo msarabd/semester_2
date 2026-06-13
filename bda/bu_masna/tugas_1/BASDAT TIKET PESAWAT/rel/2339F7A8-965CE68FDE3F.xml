@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" mainViewID="5ACA228A-C728-6272-C49C-00FC0E75ED04">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:34:14 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>32076570-2523-435C-2E92-BF29817DFF70</selectedRDBMSSite>
+</relationalModel>

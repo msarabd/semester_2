@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Bayar" directorySegmentName="seg_0" id="C4BE33D1-5BC8-8638-DBC0-8CA0ACC185DA">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 17:12:55 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<engineerTo>
+<item key="2339F7A8-79E4-F3D7-041D-965CE68FDE3F" value="true"/>
+</engineerTo>
+<sourcePk>04001FD0-5F4C-262A-4433-2D0F5FB484F3</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Membayar</nameOnSource>
+<nameOnTarget>Dibayar</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C658493B-6884-D1D6-E78E-CB13CD19CE4D</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>07CDFD70-4EF9-799F-AA9A-90465AA86785</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

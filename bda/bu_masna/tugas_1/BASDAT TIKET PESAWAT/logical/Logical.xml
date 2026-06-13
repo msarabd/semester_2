@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="96979CA3-DBE1-B4E9-F261-725F00A1683F" mainViewID="6D45AF96-6F3E-545E-F109-DA4D95A9A802">
+<createdBy>User</createdBy>
+<createdTime>2026-04-19 16:34:14 UTC</createdTime>
+<ownerDesignName>BASDAT TIKET PESAWAT</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
